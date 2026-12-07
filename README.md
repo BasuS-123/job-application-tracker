@@ -1,5 +1,16 @@
 # Job Application Tracker
 
+### 🌐 Live Demo
+
+🚀 **[Click Here to View Live Project](https://job-application-tracker-c7d1.onrender.com/)**
+
+**GitHub Repository:** [View Source Code](https://github.com/BasuS-123/job-application-tracker)
+
+---
+
+
+# Job Application Tracker
+
 A simple full stack web app to track job applications. Built with **Java 17, Spring Boot 3, Maven** on the backend and **HTML, CSS, JavaScript, Bootstrap 5** on the frontend.
 
 > **Note:** There is no database. Data is stored in an `ArrayList` in memory, so it resets whenever the app restarts.
